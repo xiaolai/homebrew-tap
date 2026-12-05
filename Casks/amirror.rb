@@ -1,6 +1,6 @@
 cask "amirror" do
-  version "1.6.3"
-  sha256 "8d941306e1c3982dfadbb04693f3e26059e7535f3bbe6d83782ca94e82c91232"
+  version "1.6.4"
+  sha256 "b9330fd397b4bcb1e541c45e8c77f291ff87cb449b14c39c401c977ede8154e1"
 
   url "https://github.com/xiaolai/amirror/releases/download/v#{version}/amirror-#{version}.zip"
   name "amirror"
