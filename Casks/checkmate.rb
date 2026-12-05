@@ -1,6 +1,6 @@
 cask "checkmate" do
-  version "0.9.3"
-  sha256 "ec21499939452c02be8b877d7cd21c3a323ded5518cef21a36332a68f64f8c9c"
+  version "0.11.0"
+  sha256 "2a1472de8851d6f717e3312524810a979bc9779b0e91c1b4c1f85000b629175f"
 
   url "https://github.com/xiaolai/checkmate/releases/download/v#{version}/Checkmate-#{version}.dmg"
   name "Checkmate"
