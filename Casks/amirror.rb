@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "amirror" do
-  version "1.7.0"
-  sha256 "a40164100ed447c3edb114370dcaab21b14f8481cc09da74fbf95cb63fa28848"
+  version "1.7.1"
+  sha256 "95c41cc4c8fee1b0879cbb9f2a64ac55db4b79005334c0ed71447f7d75ec7c74"
 
   url "https://github.com/xiaolai/amirror/releases/download/v#{version}/amirror-#{version}.zip"
   name "amirror"
