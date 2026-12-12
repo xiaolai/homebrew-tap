@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "gravitas" do
-  version "0.3.0"
-  sha256 "4f99f54470cc7176704d00fb7780c43b9fa5ad3d482c0c7aee0bbe023e906f23"
+  version "0.3.1"
+  sha256 "ea3eb8a135d7d427c2c5f8e50bb07b5eeb6ded54e5864c36b18b6ff9b3c871e4"
 
   url "https://github.com/xiaolai/gravitas/releases/download/v#{version}/Gravitas-#{version}.dmg"
   name "Gravitas"
@@ -14,6 +14,7 @@ cask "gravitas" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :tahoe
 
   app "Gravitas.app"
