@@ -4,8 +4,7 @@ cask "gravitas" do
   version "0.2.1"
   sha256 "b3dd52e1be0b0fbeced767e0a18b89ea4f19dc9a5ed2c2ed169eaddd52f4e467"
 
-  url "https://github.com/xiaolai/gravitas/releases/download/v#{version}/Gravitas-#{version}.dmg",
-      verified: "github.com/xiaolai/gravitas/"
+  url "https://github.com/xiaolai/gravitas/releases/download/v#{version}/Gravitas-#{version}.dmg"
   name "Gravitas"
   desc "Local-first AI team gateway, native companion, and sidecar workspace"
   homepage "https://github.com/xiaolai/gravitas"
