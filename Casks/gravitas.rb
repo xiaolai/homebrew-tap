@@ -4,10 +4,10 @@ cask "gravitas" do
   version "0.3.2"
   sha256 "55f71e9c774439c037f838a65d7c3af3b659d420b640aa12e171bd2375f6e7b9"
 
-  url "https://github.com/xiaolai/gravitas/releases/download/v#{version}/Gravitas-#{version}.dmg"
+  url "https://github.com/xiaolai/gravitas-releases/releases/download/v#{version}/Gravitas-#{version}.dmg"
   name "Gravitas"
   desc "Local-first AI team gateway, native companion, and sidecar workspace"
-  homepage "https://github.com/xiaolai/gravitas"
+  homepage "https://github.com/xiaolai/gravitas-releases"
 
   livecheck do
     url :url
