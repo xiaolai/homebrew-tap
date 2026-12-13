@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "gravitas" do
-  version "0.3.4"
-  sha256 "d2715bbaa5d562d6415523f93fcff6b50d94720daf98f8b961411ff0b1f3a13e"
+  version "0.3.5"
+  sha256 "a437fae885e6a61040e9edb1a26b5ae96b6b5570c3959064e055833a9a9c788b"
 
   url "https://github.com/xiaolai/gravitas-releases/releases/download/v#{version}/Gravitas-#{version}.dmg"
   name "Gravitas"
