@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "perglasses" do
-  version "0.5.4"
-  sha256 "c147490157d428170c769244cd3c8ca169ee61ad1672c2e4a4ceff0648890f09"
+  version "0.5.5"
+  sha256 "04f0c8479955f1291b9d482c818fa51dff3d9da986e9408711d901e3527187f5"
 
   url "https://github.com/xiaolai/perglasses/releases/download/v#{version}/Perglasses-#{version}-macos-arm64.dmg",
       verified: "github.com/xiaolai/perglasses/"
