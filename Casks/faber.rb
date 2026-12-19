@@ -1,29 +1,41 @@
 cask "faber" do
-  version "0.3.5"
-  sha256 "217452e9d02d3640f342bae11854072e4111d619a0e9afc7cbf801a3287f1dba"
+  version "0.4.0,11"
+  sha256 "ab16cfa4e838a405bed2ed06f4a01c8c89c5311edd1d2f67d7299b77b9828d65"
 
-  url "https://github.com/xiaolai/faber/releases/download/v#{version}/Faber-#{version}-arm64.dmg",
-      verified: "github.com/xiaolai/faber/"
-  name "Faber"
-  desc "Universal all-platform icon studio, UI spike compiler, and multi-OS live verifier"
+  url "https://github.com/xiaolai/faber/releases/download/v#{version.csv.first}-build.#{version.csv.second}/Faber-#{version.csv.first}-arm64.dmg"
+  name "Faber Review"
+  desc "Review workbench for app previews, design audits and icons"
   homepage "https://github.com/xiaolai/faber"
 
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://github.com/xiaolai/faber/releases/latest/download/appcast.xml"
+    strategy :sparkle
   end
 
-  depends_on macos: ">= :tahoe"
+  auto_updates true
   depends_on arch: :arm64
+  depends_on macos: :tahoe
 
   app "Faber.app"
   binary "#{appdir}/Faber.app/Contents/Helpers/faber", target: "faber"
   binary "#{appdir}/Faber.app/Contents/Helpers/faberd", target: "faberd"
 
-  uninstall launchctl: "com.lixiaolai.faber.daemon",
-            quit:      "com.lixiaolai.faber.macOS"
+  uninstall launchctl: [
+              "review.faber.daemon",
+              "review.faber.radar",
+              "com.lixiaolai.faber.daemon",
+              "com.lixiaolai.faber.radar",
+            ],
+            quit:      [
+              "review.faber.app",
+              "com.lixiaolai.faber.macOS",
+            ]
 
   zap trash: [
+    "~/Library/Application Support/review.faber.app",
+    "~/Library/Caches/review.faber.app",
+    "~/Library/Preferences/review.faber.app.plist",
+    "~/Library/Saved Application State/review.faber.app.savedState",
     "~/Library/Application Support/com.lixiaolai.faber.macOS",
     "~/Library/Caches/com.lixiaolai.faber.macOS",
     "~/Library/Preferences/com.lixiaolai.faber.macOS.plist",
