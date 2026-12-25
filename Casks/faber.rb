@@ -1,6 +1,6 @@
 cask "faber" do
-  version "0.5.5,19"
-  sha256 "267f1cd733218129cf448fcfbebfb5dddba2d8361e209168056212932f0d9353"
+  version "0.5.6,20"
+  sha256 "3398ddd0a3c13c3018898c4e17f0d48ac07f1b265e45433d574b5fb6f5133138"
 
   url "https://github.com/xiaolai/faber/releases/download/v#{version.csv.first}-build.#{version.csv.second}/Faber-#{version.csv.first}-arm64.dmg"
   name "Faber Review"
