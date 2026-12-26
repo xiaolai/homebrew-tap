@@ -4,7 +4,7 @@
 class Spina < Formula
   desc "Day-1 multi-platform pure-native Contract, Codegen & Guard Kit"
   homepage "https://github.com/xiaolai/spina"
-  VERSION = "0.3.1"
+  VERSION = "0.3.2"
   license "MIT"
 
   depends_on "node"
@@ -12,16 +12,16 @@ class Spina < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/xiaolai/spina/releases/download/v#{VERSION}/spina-darwin-arm64.tar.gz"
-      sha256 "5585e546e4ab76abd89c3e90b479888bba89921fd199ffcb4663b31e6eb8d528"
+      sha256 "e1f902187a8a45466fcd0a9ae5220583008ee37420d96ad78abb55eaee8a7ce0"
     else
       url "https://github.com/xiaolai/spina/releases/download/v#{VERSION}/spina-darwin-amd64.tar.gz"
-      sha256 "b84749ca2d904c968a195b15257cd3d4a606b3ff0fcac5b81c3792d3d53bc097"
+      sha256 "89c77fdfbeafd1ba510ee87d3ed2f273f35bca2713b0178085480a0e23fed39c"
     end
   end
 
   on_linux do
     url "https://github.com/xiaolai/spina/releases/download/v#{VERSION}/spina-#{VERSION}.tar.gz"
-    sha256 "6a8e75561a67cb943e4208f7785d75620c0d64a6ae7e813dc0fb72fb12c5d6ea"
+    sha256 "f3ecb18b160674c047ad8ccb49e2759d897c976f276c0196af292d1b7c6188cd"
   end
 
   def install
