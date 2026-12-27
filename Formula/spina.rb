@@ -4,7 +4,7 @@
 class Spina < Formula
   desc "Day-1 multi-platform pure-native Contract, Codegen & Guard Kit"
   homepage "https://github.com/xiaolai/spina"
-  VERSION = "0.4.1"
+  VERSION = "0.5.0"
   license "MIT"
 
   depends_on "node"
@@ -12,16 +12,16 @@ class Spina < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/xiaolai/spina/releases/download/v#{VERSION}/spina-darwin-arm64.tar.gz"
-      sha256 "58d875c5cf91520ceefd6804453ef72029f40862c94131bcc7a6b7e48c67c79a"
+      sha256 "cdbd89159f3c424963ae804b84072b5621342f49ce6eda7d6dc4302c1d79fe64"
     else
       url "https://github.com/xiaolai/spina/releases/download/v#{VERSION}/spina-darwin-amd64.tar.gz"
-      sha256 "2a2b0b9e69f7fd67469245c6eaad2154716488fd3cfec39267745801abc7c546"
+      sha256 "4ed94df1b3054c3290edfcdcc4a06c1addc7bbd129b43c68d8d0ddbb4cb20c3c"
     end
   end
 
   on_linux do
     url "https://github.com/xiaolai/spina/releases/download/v#{VERSION}/spina-#{VERSION}.tar.gz"
-    sha256 "56cb5fd61e6787f7d446bb57bbd924d56da24cdf563be9641f653769165f2c11"
+    sha256 "61fb45773e30760846e8fdb735277bc8f677990f7cda1516fd50a46e30ffd19a"
   end
 
   def install
@@ -29,8 +29,8 @@ class Spina < Formula
       libexec.install Dir["libexec/*"]
       bin.install "spina"
     else
-      libexec.install "bin", "src", "package.json"
-      bin.install_symlink libexec/"bin/spina.mjs" => "spina"
+      libexec.install "bin", "src", "packaging", "package.json", "README.md", "LICENSE"
+      bin.install "spina"
     end
   end
 
