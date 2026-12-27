@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "claviger" do
-  version "1.0.8"
-  sha256 "5e408bc83055780c5f2d08c540a8ae21577d6a0508e53a28457f3b4ec2fcb46c"
+  version "1.0.9"
+  sha256 "7a81c6e96ed8134fbd5dcdce75b479bbcba160be09e756c852156c17e76164ec"
 
   url "https://github.com/xiaolai/claviger/releases/download/v#{version}/Claviger-#{version}.dmg"
   name "Claviger"
