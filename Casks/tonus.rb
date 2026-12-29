@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "tonus" do
-  version "1.0.3"
-  sha256 "f3f73ab4e52b0ef7ed197f5d04b5aead421eaf7637e050daa7e697386e25e3c4"
+  version "1.0.4"
+  sha256 "3dd80c5f40676e57c27a9e8c1d8276b98d24473242c425b19d0b74081cf142bb"
 
   url "https://github.com/xiaolai/tonus/releases/download/v#{version}/Tonus-#{version}.dmg"
   name "Tonus"
