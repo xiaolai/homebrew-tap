@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "scena" do
-  version "0.1.2"
-  sha256 "6ec82737ee0409474d504702ee93b1aa3f127dffb0c989942da383a9cf066dda"
+  version "0.1.3"
+  sha256 "625f0f2402a2e5487b1942b8b23eb365238570af5bda7c0e976761d29be338fd"
 
   url "https://github.com/xiaolai/scena/releases/download/v#{version}/Scena-#{version}.dmg"
   name "Scena"
@@ -13,6 +13,8 @@ cask "scena" do
     url :url
     strategy :github_latest
   end
+
+  auto_updates true
 
   depends_on arch: :arm64
   depends_on formula: "mpv"
