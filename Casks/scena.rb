@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "scena" do
-  version "0.1.1"
-  sha256 "23de17c5dc529d9e93610fb014b278f5fbf80e1d94f8f0e4fccccd24bc0617e9"
+  version "0.1.2"
+  sha256 "6ec82737ee0409474d504702ee93b1aa3f127dffb0c989942da383a9cf066dda"
 
   url "https://github.com/xiaolai/scena/releases/download/v#{version}/Scena-#{version}.dmg"
   name "Scena"
@@ -15,6 +15,7 @@ cask "scena" do
   end
 
   depends_on arch: :arm64
+  depends_on formula: "mpv"
   depends_on macos: :tahoe
 
   app "Scena.app"
