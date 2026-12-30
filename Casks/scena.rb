@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "scena" do
-  version "0.1.3"
-  sha256 "625f0f2402a2e5487b1942b8b23eb365238570af5bda7c0e976761d29be338fd"
+  version "0.1.4"
+  sha256 "8e9932d4473f3cbc6fe473407da9a29675225872eea820473d7fe4e3844f1702"
 
   url "https://github.com/xiaolai/scena/releases/download/v#{version}/Scena-#{version}.dmg"
   name "Scena"
