@@ -1,11 +1,11 @@
 # frozen_string_literal: true
 
 cask "amirror" do
-  version "1.8.3"
-  sha256 "e9c3950894efba71d8f2bf9c7767966478f73c19aff7b947ea683593a67e8e26"
+  version "1.8.4"
+  sha256 "334de7058600ae8971379e7b29f4dde5f6077fc48ae9549947b5d673f9d02615"
 
   url "https://github.com/xiaolai/amirror/releases/download/v#{version}/amirror-#{version}.zip"
-  name "amirror"
+  name "aMirror"
   desc "Mirror and control Android devices over USB or Wi-Fi"
   homepage "https://github.com/xiaolai/amirror"
 
@@ -16,5 +16,5 @@ cask "amirror" do
 
   depends_on macos: :sonoma
 
-  app "amirror.app"
+  app "aMirror.app"
 end
