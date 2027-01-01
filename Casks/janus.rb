@@ -1,6 +1,6 @@
 cask "janus" do
-  version "0.2.1,3"
-  sha256 "919ad52acb72972c4b565f6ec8c5f3c603366b45e9a22357799db266647c28ac"
+  version "0.4.0,5"
+  sha256 "1e6c45a82eba1a8f6e3bc14124309082c345b731b5e45ce1f97aaf0825f45a88"
 
   url "https://github.com/xiaolai/janus/releases/download/v#{version.csv.first}/JanusHost-#{version.csv.first}-macos-arm64.dmg",
       verified: "github.com/xiaolai/janus/"
@@ -15,7 +15,7 @@ cask "janus" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: :tahoe
 
   app "JanusHost.app"
   binary "#{appdir}/JanusHost.app/Contents/Helpers/janus", target: "janus"
