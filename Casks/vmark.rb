@@ -1,13 +1,13 @@
 cask "vmark" do
-  version "1.1.7"
+  version "1.1.8"
 
   on_arm do
-    sha256 "77494cfeacee91347166618cbe82e294e9d86552fff505550e7791f1681e8b23"
+    sha256 "c8b47ba6ab09449130ae01e37cd6aedceb40bf15cea170bbdda8d9a765d7e9e9"
     url "https://github.com/xiaolai/vmark/releases/download/v#{version}/VMark_#{version}_aarch64.dmg"
   end
 
   on_intel do
-    sha256 "2d4505a90f63dc402fc1882356c4fcc260948355fe10e6b60d5698183d7a34c3"
+    sha256 "e39e26eb2439a5f0650d94092ad741dda5daf74d62f46550e1cfc2aca443b276"
     url "https://github.com/xiaolai/vmark/releases/download/v#{version}/VMark_#{version}_x64.dmg"
   end
 
